@@ -19,7 +19,7 @@ Ejemplo mínimo de chat completion con el SDK oficial de Python de Mistral.
 3. Instala el SDK oficial:
 
    ```bash
-   python -m pip install mistralai
+   python -m pip install "mistralai>=2"
    ```
 
 ## Ejecutar
